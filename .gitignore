@@ -24,3 +24,11 @@ __pycache__/
 *-output/
 # <<< skill-artifacts
 /examples/
+
+# env files
+.env*
+!.env*.example
+!.env*.template
+
+# local tooling (machine-specific)
+.axt-profile.json*

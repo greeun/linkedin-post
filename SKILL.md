@@ -14,6 +14,7 @@ description: |
   KO: "링크드인 글", "링크드인 포스트", "링크드인 글 작성", "링크드인 초안",
   "링크드인 홍보글", "링크드인 발표글", "링크드인 채용글", "링크드인에 올릴 글",
   "이 프로젝트 링크드인에 써줘", "링크드인 게시글 써줘".
+version: 1.0.0
 ---
 
 # LinkedIn Post (Draft + Evaluate)
@@ -194,4 +195,3 @@ and **document (PDF) carousels**; both outperform a wall of text for structured 
 - 하네스 원칙 매핑(원문 → LinkedIn 글쓰기): [references/harness-principles.md](references/harness-principles.md)
 - 포스트 유형별 길이·훅·구조 템플릿·AI 슬롭 체크리스트: [references/post-patterns.md](references/post-patterns.md)
 - 수동 게시 상세 가이드·트러블슈팅: [references/posting-guide.md](references/posting-guide.md)
-- 실제 실행 예시(claude-sessions 홍보 포스트, R1–R3): [examples/claude-sessions-run/](examples/claude-sessions-run/)
